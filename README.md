@@ -122,7 +122,6 @@ An ESP32 robot controlled by a neural network running in the cloud. Sensor data 
 <br />
 
 
-<p align="center"><img width="96%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Har-Ness-0&layout=compact&langs_count=8&card_width=934&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Top languages" /></p>
 
 <!-- ============================== FOOTER ============================== -->
 <p align="center">
